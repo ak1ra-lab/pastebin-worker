@@ -21,7 +21,7 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 import requests
 
-DEFAULT_DOMAIN = "https://shz.al"
+DEFAULT_DOMAIN = "https://komj.uk"
 SCRIPT_NAME = "pb"
 MPU_THRESHOLD = 5 * 1024 * 1024  # switch to multipart upload above this size
 MPU_CHUNK_SIZE = 5 * 1024 * 1024  # R2 requires every part except the last to be >=5 MiB
